@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Latihan P1 Felita Azzahra Ramadhani</string>
+    <string name="student_name">Felita Azzahra Ramadhani</string>
+    <string name="student_class">Kelas RPL-5A · Pemrograman Mobile Advanced</string>
+    <string name="learning_target_title">Target Belajar &amp; Ide Aplikasi Mobile</string>
+    <string name="learning_target_desc">Membangun aplikasi mobile modern berbasis Jetpack Compose dengan arsitektur bersih, integrasi API/Cloud, dan state yang responsif.</string>
+</resources>
